@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, ik ben Naomi 🌻
 
-<!--
-**naomi696/naomi696** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder van [New Marketing Ideas](https://newmarketingideas.business). Ik help B2B-kmo's in Vlaanderen en Nederland, vaak in bouw en installatie, om gevonden, begrepen en gebeld te worden. Door Google, door AI en vooral door de juiste klant.
 
-Here are some ideas to get you started:
+## Wat je hier vindt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Claude-skills uit mijn eigen werk, afgestemd op hoe het in Vlaanderen werkt: regiopagina's die Google niet als kopie ziet, een bedrijfsprofiel dat klopt, offerteaanvragen die echt binnenkomen, en meten of AI je bedrijf noemt.
+
+De eerste repo, **vindbaar-in-vlaanderen**, staat hier binnenkort.
+
+## Contact
+
+[newmarketingideas.business](https://newmarketingideas.business) · [LinkedIn](https://www.linkedin.com/in/naomi-moyens/)
